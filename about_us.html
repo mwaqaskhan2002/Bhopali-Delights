@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bhopali Delights</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="about_us.css" />
+    <link rel="stylesheet" href="about_us_media.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Caveat:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+HU&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <header>
+        <!-- Top Bar -->
+        <div class="top_bar container-fluid bg-black text-white py-2 d-none d-md-block ">
+            <div class="top_bar_container container">
+                <div class="container">
+                    <div class="row d-flex justify-content-between align-items-center mx-1 ">
+                        <div class="topbar_item1 col-6 d-flex flex-column gap-2 flex-lg-row text-white ">
+                            <a href="" class="mx-1 text-white text-decoration-none"><i
+                                    class="bi bi-telephone-fill mx-1"></i>+923142376378 </a>
+                            <a href="" class="mx-1 text-white text-decoration-none"><i
+                                    class="bi bi-envelope-open-fill mx-1"></i>info@bhopalidelights.com
+                            </a>
+                        </div>
+                        <div class="social_media_links col-6 d-flex justify-content-end gap-2">
+                            <a href="#"><i class="fa-brands fa-facebook-f" style="color: #ffffff;"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter" style="color: #ffffff;"></i></a>
+                            <a href=""><i class="fa-brands fa-linkedin-in" style="color: #ffffff;"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav_bar container-fluid position-absolute z-1">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg ">
+                    <div class="navbar_logo col-3 d-flex justify-content-end me-auto">
+                        <a class="navbar-brand " href="home.html">
+                            <img src="images/logo.png" alt="" height="80" width="80" class="img-fluid" />
+                        </a>
+                    </div>
+
+                    <!-- Off Canvas -->
+                    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasScrolling"
+                        aria-labelledby="offcanvasScrolling">
+
+                        <!-- Off Canvas Header -->
+                        <div class="offcanvas-header bg-danger">
+                            <h5 class="offcanvas-title" id="offcanvasScrolling">
+                                <a class="navbar-brand " href="#">
+                                    <img src="images/logo.png" alt="" height="80" width="80" class="img-fluid" />
+                                </a>
+                            </h5>
+                            <button type="button" class="btn-close bg-light" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+
+                        <!-- Off Canvas Body -->
+                        <div class="offcanvas-body">
+                            <ul class="navbar-nav justify-content-start align-items-center flex-grow-1 pe-3 text-white">
+                                <li class="nav-item mx-lg-2 my-3 m-lg-0">
+                                    <a class="nav-link" href="home.html">Home</a>
+                                </li>
+                                <li class="nav-item mx-lg-2 my-3 m-lg-0">
+                                    <a class="nav-link" href="#">Menu</a>
+                                </li>
+                                <li class="nav-item mx-lg-2 my-3 m-lg-0">
+                                    <a class="nav-link active" href="about_us.html">About</a>
+                                </li>
+                                <li class="nav-item mx-lg-2 my-3 m-lg-0">
+                                    <a class="nav-link " aria-current="page" href="contact.html">Contact</a>
+                                </li>
+
+                                <div class="d-flex flex-column align-items-center d-lg-none container-fluid mt-2">
+                                    <button class="login-button btn container-fluid px-3 py-3 text-white rounded-1 "
+                                        type="submit">Login</button>
+                                </div>
+                            </ul>
+                            <div class="btn-group me-2 d-none d-lg-block d-flex align-items-center fs-6" role="group"
+                                aria-label="Basic example">
+                                <button class="heart_button mx-1 border-0hite bg-transparent rounded-circle">
+                                    <i class="fa-solid fa-heart" style="color: #ffffff;"></i>
+                                </button>
+                                <button class="user_button mx-1 border-0hite bg-transparent rounded-circle ">
+                                    <i class="fa-solid fa-user" style="color: #ffffff;"></i>
+                                </button>
+                                <button
+                                    class="shopping_basket_button mx-1 border-0hite bg-transparent rounded-circle position-relative">
+                                    <i class="bi bi-basket2-fill" style="color: #ffffff;"></i>
+                                    <span
+                                        class="position-absolute top-0 start-100 translate-middle badge border-0ight rounded-circle d-lg-block d-none bg-warning">1</span>
+                                </button>
+                                <button class="login-button btn ms-3 px-5 py-3 text-white rounded-2" type="submit"
+                                    id="mainNav">Login</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="btn-group me-2 d-block d-lg-none fs-6" role="group" aria-label="Basic example">
+                        <button class="heart_button mx-1 border-0hite bg-transparent rounded-circle">
+                            <i class="fa-solid fa-heart" style="color: #ffffff;"></i>
+                        </button>
+                        <button class="user_button mx-1 border-0hite bg-transparent rounded-circle ">
+                            <i class="fa-solid fa-user" style="color: #ffffff;"></i>
+                        </button>
+                        <button class="shopping_basket_button mx-1 border-0hite bg-transparent rounded-circle">
+                            <i class="bi bi-basket2-fill" style="color: #ffffff;"></i>
+                        </button>
+                    </div>
+
+
+                    <!-- Button Toggle -->
+                    <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="section_1 container-fluid d-flex justify-content-center align-items-center">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold text-white">About Us</h1>
+            <p class="lead text-white">Home/About Us</p>
+        </div>
+    </section>
+
+
+    <section class="section-2 container-fluid d-flex justify-content-center align-items-center py-5">
+        <div class="container">
+            <div class="row g-3">
+                <div class="about-us-text-wrapper col-lg-6 col-12">
+                    <h4 class=".fs-1">About Company</h4>
+                    <h1 class="fw-bold .display-5" style="color: rgba(42, 67, 93, 1);">Our<span
+                            style="color: rgba(204, 51, 51, 1);"> History</span></h1>
+
+                    <p class="fw-normal">Consistently, in this era of so many foody people visits our website ‘Bhopali
+                        delights’ newly
+                        around the globe. We’re
+                        tied in with presenting crisp, desi or Mughal foods, regardless of whether it implies going
+                        the traditional mile. When you stroll through our entryways, we do what we can to make everybody
+                        feel comfortable in
+                        light of the fact that our family stretches out through your locale. Today, we can be
+                        found in numerous nations and have our sights on extending much more. Be that as it may,
+                        regardless of where you
+                        discover us, quality will dependably be our formula.
+
+                        <li class="list-unstyled">We Believe in Quality. All around. Quality food can’t be made without
+                            quality initiative.
+                        </li>
+
+                        <li class="list-unstyled">Around here, we don’t make do with anything short of food we’re glad
+                            to serve. Furthermore, we don’t simply check in.
+                        </li>
+
+                        <li class="list-unstyled">Not when we can likewise turn into our best, make companions, and have
+                            some good times while we’re grinding away. We’re the fast food organization that lives
+                            unpacked.
+                        </li>
+                    </p>
+
+                </div>
+
+                <div class="col-lg-6 col-12 p-4">
+                    <div class="text-sm-end text-center">
+                        <img src="images/img-1.png" alt="" class="img-1 img-fluid text-end">
+                    </div>
+                    <div class="d-none d-sm-block">
+                        <img src="images/img-2.png" alt="" class="img-2 img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-3 container-fluid d-flex justify-content-center align-items-center py-5">
+        <div class="container">
+            <div class="row d-flex justify-content-around gy-4">
+                <div class="col-lg-6 col-12 text-center">
+                    <div class="section-3-image-wrapper position-lg-relative">
+                        <img src="images/food.png" alt="" class="img-fluid ">
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="section-3-text-wrapper text-center text-lg-start my-3 ">
+                        <h4 class="mb-3">Testimonial</h4>
+                        <h2 class="fw-semibold text-black display-7 mb-3 ">Special Care For Our Every Food & Vegetable
+                            Lover</h2>
+                    </div>
+
+                    <div class="section-3-card-wrapper position-lg-absolute z-2 mt-lg-5">
+                        <div class="row row-cols-1 row-cols-lg-3 g-4 pt-lg-1">
+                            <div class="d-flex justify-content-center justify-content-lg-start">
+                                <div class="card-1 sm-5 lg-12 card bg-white p-3">
+                                    <i class="fa-solid fa-utensils display-4" style="color: #cc3333;"></i>
+                                    <h4 class="fw-bold mt-3">Fresh Food</h4>
+                                    <p>You can place your order and you receive it within 4 hours, delivered in within
+                                        time to keep it fresh.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-center justify-content-lg-start">
+                                <div class="card-2 sm-5 lg-12 card bg-white p-3">
+                                    <i class="fa-solid fa-book-open display-4" style="color: #cc3333;"></i>
+                                    <h4 class="fw-bold mt-3">Great Menu</h4>
+                                    <p>You can place your order and you receive it within 4 hours, delivered in within
+                                        time to keep it fresh.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-center justify-content-lg-start">
+                                <div class="card-3 sm-5 lg-12 card bg-white p-3">
+                                    <i class="fa-regular fa-truck display-4 " style="color: #cc3333;"></i>
+                                    <h4 class="fw-bold mt-3">Fast Delivery</h4>
+                                    <p>You can place your order and you receive it within 4 hours, delivered in within
+                                        time to keep it fresh.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section-4 container-fluid d-flex flex-column justify-content-center align-items-center py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 section-4-text-wrapper text-center text-lg-start my-3">
+                    <h4 class=".fs-1">Meet Our Team</h4>
+                    <h1 class="fw-bold display-5" style="color: rgba(42, 67, 93, 1);">Experience <span
+                            style="color: rgba(204, 51, 51, 1);">
+                            Our Chef</span></h1>
+                </div>
+                <div
+                    class="carousel-buttons col-lg-6 col-12 d-flex justify-content-center justify-content-lg-end align-items-center gap-3 my-3">
+
+                    <!-- Left Button -->
+                    <button type="button " class="btn btn-success rounded-2 swiper-prev">
+                        <i class="bi bi-arrow-left-short display-6"></i>
+                    </button>
+
+                    <!-- Right Button -->
+                    <button type="button" class="btn btn-success rounded-2 swiper-next">
+                        <i class="bi bi-arrow-right-short display-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carousel -->
+        <div class="carousel swiper container-fluid overflow-hidden">
+            <div class="swiper-wrapper">  
+
+                <!-- 1st slide -->
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-1.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Charles Davis</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2nd slide -->
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-2.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Joseph C. Roberson</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 3rd slide -->
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-3.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Timothy N. Allison</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4th Slide -->
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-4.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Richard L. McDonald</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5th Slide -->
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-5.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Gregory J. Vansant</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-6.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Gregory J. Vansant</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-1.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Charles Davis</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-2.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Joseph C. Roberson</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-3.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Timothy N. Allison</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-4.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Richard L. McDonald</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-5.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Gregory J. Vansant</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card p-3 rounded-0 border-0">
+                        <img src="images/chef-6.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="card-title text-center">Gregory J. Vansant</h6>
+                            <p class="card-text text-danger text-center">Senior Chef</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="testimonial container-fluid d-flex justify-content-center align-items-center">
+        <div class="container ">
+            <div class="row flex-column">
+
+                <div class="testimonial-text-wrapper col-12 text-center">
+                    <h4>Testimonial</h4>
+                    <h1 class="fw-bold">Client <span>Feedback</span></h1>
+                </div>
+
+                <div class="splide" aria-label="Client Testimonials">
+                    <div class="splide__track px-5 py-5">
+                        <div class="splide__list container  ">
+
+                            <li class="splide__slide d-flex justify-content-center ">
+                                <div class="col-lg-12 col-11 testimonial-card-1 card ps-3 position-relative ">
+                                    <div class="testimonial-card mb-3 d-flex flex-column">
+                                        <div class="d-flex flex-row">
+                                            <img src="images/card-1-profile.png" alt="" class="testimonial-img">
+                                            <div class="card-body d-flex flex-column">
+                                                <p class="card-title">Jameel</p>
+                                                <p class="card-text">CEO A4Tech Ltd.</p>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <p class="card-text m-2">Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore
+                                                magna
+                                                aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                                                laboris
+                                                nisi ut aliquip ex ea
+                                                commodo
+                                                consequat.</p>
+                                        </div>
+                                        <img src="images/french-fries-vector.png" alt="" class="position-absolute end-0"
+                                            height="100">
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide d-flex justify-content-center">
+                                <div class="col-lg-12 col-11 testimonial-card-1 card ps-3 position-relative">
+                                    <div class="testimonial-card mb-3 d-flex flex-column">
+                                        <div class="d-flex flex-row">
+                                            <img src="images/card-2-img.png" alt="" class="testimonial-img">
+                                            <div class="card-body d-flex flex-column">
+                                                <p class="card-title">Lubna Khan</p>
+                                                <p class="card-text">CEO A4Tech Ltd.</p>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <p class="card-text m-2">Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore
+                                                magna
+                                                aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                                                laboris
+                                                nisi ut aliquip ex ea
+                                                commodo
+                                                consequat.</p>
+                                        </div>
+                                        <img src="images/french-fries-vector.png" alt="" class="position-absolute end-0"
+                                            height="100">
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide d-flex justify-content-center">
+                                <div class="col-lg-12 col-11 testimonial-card-1 card ps-3 position-relative">
+                                    <div class="testimonial-card mb-3 d-flex flex-column">
+                                        <div class="d-flex flex-row">
+                                            <img src="images/card-1-profile.png" alt="" class="testimonial-img">
+                                            <div class="card-body d-flex flex-column">
+                                                <p class="card-title">Jameel</p>
+                                                <p class="card-text">CEO A4Tech Ltd.</p>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <p class="card-text m-2">Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore
+                                                magna
+                                                aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                                                laboris
+                                                nisi ut aliquip ex ea
+                                                commodo
+                                                consequat.</p>
+                                        </div>
+                                        <img src="images/french-fries-vector.png" alt="" class="position-absolute end-0"
+                                            height="100">
+                                    </div>
+                                </div>
+                            </li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-1 text-white container-fluid d-flex flex-column justify-content-center">
+        <div class="footer-container-1 container mt-3">
+            <div class="row d-flex justify-content-between align-items-center py-3 gy-4">
+                <div class="col-lg-2 d-flex justify-content-center justify-content-lg-center justify-content-sm-start">
+                    <img src="images/logo.png" alt="" class="img-fluid" height="80" width="79">
+                </div>
+                <div class="col-lg-7 d-flex justify-content-center justify-content-sm-start justify-content-lg-center">
+                    <h1 class="text-white fw-bold">Feel Hunger! Order Your <span class="text-warning fw-bold">Like
+                            Food.</span></h1>
+                </div>
+                <div class="col  d-flex justify-content-lg-end justify-content-sm-start justify-content-center">
+                    <button class="order-now-button btn fw-semibold">Order Now</button>
+                </div>
+            </div>
+            <hr class="border-2 opacity-100">
+        </div>
+
+        <div class="footer-container-2 container my-5">
+            <div class="row row-cols-sm-2 row-cols-1 row-cols-lg-4 g-4">
+                <div class="col">
+                    <p class="fw-bold">Product Categories</p>
+                    <ul class="menu-list ">
+                        <li><a href="#" class="text-white text-decoration-none">Chicken</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Beef</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Mutton</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Desert</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Sweets</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Veg</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Chinese</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Chat</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Frozen Items</a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <p class="fw-bold">Bhopali Delights</p>
+
+                    <div class="contact m-0">
+                        <p>+923142376378</p>
+                        <p>info@bhopalidelights.com</p>
+                    </div>
+
+                    <a href="" class="fw-light text-decoration-none text-warning">Make a Call</a>
+                </div>
+                <div class="col">
+                    <p class="fw-bold">Follow Us</p>
+                    <div class="social-media d-flex gap-3">
+                        <a href=""><i class="fa-brands fa-facebook-f text-white"></i></a>
+                        <a href=""><i class="fa-brands fa-twitter text-white"></i></a>
+                        <a href=""><i class="fa-brands fa-linkedin-in text-white"></i></a>
+                    </div>
+                </div>
+                <div class="col">
+                    <p class="fw-bold">News Letter</p>
+
+                    <div class="newsletter-box col-3 input-group mb-3">
+                        <input type="text" class="form-control p-2 bg-transparent border-1 rounded-0 border-white"
+                            placeholder="" aria-label="Example text with button addon" aria-describedby="button-addon1">
+                        <button class="btn bg-danger text-white" type="button" id="button-addon1"><i
+                                class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+
+                    <a href="" class="fw-light text-decoration-none text-warning">Subscribe Now</a>
+                </div>
+            </div>
+        </div>
+
+
+
+    </footer>
+    <div class="footer-bottom container-fluid w-100 text-center text-black d-flex flex-row justify-content-center align-items-center bg-white">
+        <div class="container d-flex  justify-content-between align-items-center">
+            <p class="mt-2">Powered By: <img src="images/digitech-logo.png" alt="digitech infra associates"></p>
+            <p class="mt-2">Copyright &copy; 2022 <span style="color: #cc3333;">Bhopalidelights</span></p>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

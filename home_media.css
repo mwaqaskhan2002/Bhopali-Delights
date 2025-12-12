@@ -1,0 +1,292 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (min-width: 992px){
+   
+
+    /* Login-Button  */
+    .login-button{
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+    height: 53px;
+    width: 128px;
+}
+
+.text-wrapper h1{
+    width: 75% !important;
+}
+
+}
+
+@media (max-width: 992px){
+    .section-1_content{
+        width: 60% !important;
+    }
+
+
+    .login-button{
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+    width: 100% !important
+}
+
+
+.section-3-3rd-row .card-title {
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 0.25rem; 
+    max-width: min-content;
+}
+
+.section-3-3rd-row p {
+    font-weight: 400;
+    font-size: 12px;
+    margin-bottom: 0; 
+}
+
+/* .text-wrapper h1{
+    width: 75% !important;
+} */
+
+/* .section-3{
+
+    height: 1071px;    
+} */
+}
+
+
+@media (min-width: 768px) and (max-width: 992px) {
+    .section-7 .food-item{
+        transform: translate(-60%, -20%)
+}
+}
+
+@media (max-width: 768px){
+
+    /* Text Wrapper */
+
+    .text-wrapper{
+    /* border: 1px solid black; */
+    color: rgba(42, 67, 93, 1);
+    font-size: 40px;
+    font-weight: 800;
+    font-family: 'Poppins';
+}
+    /* Order Now Button */
+
+    .order-now-button{
+    height: 50px;
+    width: 150px;
+}
+
+.card img {
+    max-height: 100px;
+    width: 18%;
+}
+
+/* Section 5 */
+
+.section-5 h1{
+    font-size: 30px;
+}
+
+.section-5-container-2 p{
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.section-5-container-2 .delivery-info span{
+    font-size: 18px;
+}
+
+.delivery-info .order-now-button{
+    height: 60px;
+    width: 140px;
+}
+}
+
+@media (max-width: 576px){
+    .section-1_content{
+        height: 60% !important;
+    }
+
+    /* Text Wrapper */
+    .text-wrapper{
+        height: 100% !important;
+    }
+
+    /* Order Now Button */
+    .order-now-button{
+    height: 35px;
+    width: 120px;
+    font-size: 12px;
+}
+
+/* Section 2 */
+.section-2_content .card {
+    height: 200px;
+    background-size: cover;
+  }
+
+  .section-2_content .card h1{
+    font-size: 25px;
+    font-weight: 700;
+}
+.section-2_content .card h3{
+    font-size: 20px;
+    font-weight: 700;
+    width: min-content;
+}
+.section-2_content .card p{
+    font-size: 12px;
+    font-weight: 400;
+}
+
+  .section-2_content button{
+    height: 35px;
+    width: 90px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+/* Section 3 */
+
+.section-3-container h1{
+    font-size: 34px;
+    font-weight: 700;
+    font-family: 'Poppins';
+    line-height: 100%;
+}
+.section-3-container span{
+    color: rgba(204, 51, 51, 1);
+    text-transform: uppercase;
+}
+.section-3-container h4{
+    font-family: 'Caveat';
+    font-weight: 400;
+    color: rgba(204, 51, 51, 1);
+    font-size: 28px;
+}
+.menuitem {
+    height: 120px; 
+    font-size: 14px;
+}
+
+.menuitem img {
+    max-height: 70px; 
+    padding: 12px;
+}
+
+.section-3-3rd-row .card-title{
+    font-weight: 600;
+    font-size: 24px;
+}
+.section-3-3rd-row p{
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.card img {
+    max-height: 100px;
+    width: 15%;
+}
+
+.section-3-3rd-row .card-title {
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 0.25rem; 
+    max-width: min-content;
+}
+
+.section-3-3rd-row p {
+    font-weight: 400;
+    font-size: 12px;
+    margin-bottom: 0; 
+}
+
+
+.view-all-items-button{
+    height: 35px;
+    width: 120px;
+    font-size: 12px;
+}
+
+
+/* Section 4 */
+.section-4_content{
+    display: flex;
+    justify-content: center;
+}
+.section-4-text-wrapper{
+    margin: auto;
+}
+
+.section-4_content h4{
+    font-size: 26px;
+}
+
+.section-4_content h1 span{
+    font-size: 38px;
+}
+
+/* Section 5 */
+
+.section-5-container-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.delivery-info .order-now-button{
+    height: 40px;
+    width: 120px;
+}
+
+/* Pill Tabs */
+.pill_tabs {
+  color: rgba(42, 67, 93, 1);
+  font-size: 14px;
+  margin: 20px 0px;
+}
+
+
+.section-7 .food-item{
+    min-height: 100px;
+    min-width: 100px;
+    font-size: 12px;
+}
+
+.chef-name h4{
+    width: min-content;
+}
+
+.testimonial-img {
+    width: 80px;
+    height: 70px;
+}
+
+.card-title{
+    font-size: 15px;
+}
+.card-test{
+    font-size: 12px;
+}
+
+.menu-list a {
+    font-size: 12px;
+}
+
+.footer-copyright-bar{
+    font-family: 'Robot, san-serif';
+    font-size: 12px;
+}
+
+}
+
+
+@media (min-width: 576px){
+    
+}

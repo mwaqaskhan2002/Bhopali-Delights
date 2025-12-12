@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins";
+}
+
+/* .top_bar_container *{
+    border: 1px solid white;
+} */
+
+.top_bar{
+    font-size: 14px;
+}
+
+/* .nav_bar *{
+    border: 1px solid rgb(0, 0, 0);
+} */
+
+.section_1 {
+    background-image: url(images/header-img.png);
+    height: 451px;
+    position: relative;
+    z-index: -1;
+}
+
+.navbar_tabs {
+    /* border: 1px solid rgb(20, 20, 20); */
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* --- Desktop navbar --- */
+.navbar-nav .nav-link {
+  color: white !important;
+  transition: color 0.3s ease;
+}
+
+/* Active link on desktop */
+.navbar-nav .nav-link.active {
+  color: rgba(204, 51, 51, 1) !important;
+}
+
+
+.shopping_basket_button, .user_button, .heart_button {
+    font-size: 1.2rem;
+    color: white;
+    transition: color 0.3s ease;
+    height: 36px;
+    width: 36px;
+}
+
+.login-button{
+    background-color: #CC3333;
+    border: none;
+    font-size: 14px;
+}
+
+.login-button:hover{
+    background-color: rgb(255, 143, 102)
+}
+
+.navbar-toggler {
+    border: none;
+    font-size: 1.2rem;
+}
+
+.navbar-toggler:focus,
+.btn-close:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+/* .btn-group button{
+    border-radius: 50%;
+    
+} */
+
+.section-2{
+    background-image: url(images/section-2-about-us-img.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* .section-2 *{
+    border: 1px solid black;
+} */
+
+.about-us-text-wrapper h4,
+.section-3-text-wrapper h4, 
+.section-4-text-wrapper h4{
+    font-family: 'Caveat';
+    color: rgba(204, 51, 51, 1);
+    font-size: 33px;
+} 
+.about-us-text-wrapper h1{
+    color: rgba(204, 51, 51, 1);
+} 
+
+.about-us-text-wrapper li::before {
+    content: "> ";
+    color: rgba(204, 51, 51, 1);
+    /* font-weight: 400; */
+}
+
+.img-1{
+    width: 80%;
+}
+.img-2{
+    width: 30%;
+    margin-top: -130px;
+}
+
+.section-3{
+    background-image: url(images/section-3-about-us-img.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* .section-3 *{
+    border: 1px solid black;
+} */
+
+
+/* .section-4 *{
+    border: 1px solid black;
+} */
+
+.carousel img{
+    border-radius: 55%;
+}
+
+.carousel-buttons .btn{
+    background-color: rgba(103, 164, 5, 1)
+}
+
+.testimonial {
+    height: 684px;
+    background-image: url(images/about-us-testimonial-img.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgba(42, 67, 93, 1);
+}
+
+
+
+
+/* .section-8-text-wrapper{
+    border: 1px solid black;
+} */
+
+.testimonial-text-wrapper h4 {
+    font-family: "Caveat";
+    font-size: 36px;
+    color: rgba(204, 51, 51, 1);
+}
+
+.testimonial-text-wrapper h1 {
+    color: rgba(42, 67, 93, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+.testimonial-text-wrapper span {
+    color: rgba(204, 51, 51, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+
+/* .testimonial-card-1 {
+    background-color: white;
+    /* height: 250px; */
+/* } */
+
+.testimonial-card {
+    background-color: white;
+}
+
+.card-title {
+    font-size: 18px;
+}
+
+.card-test {
+    font-size: 15px;
+}
+
+.testimonial-img {
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+
+.splide__pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    /* space between squares */
+    margin-top: 1rem;
+    /* space between dots */
+}
+
+/* Each dot */
+.splide__pagination__page {
+    width: 4px !important;
+    /* size of each square */
+    height: 4px !important;
+    border-radius: 0 !important;
+    background-color: rgba(42, 67, 93, 1) !important;
+    /* default grey color */
+    border: none;
+    transition: all 0.3s ease;
+}
+
+/* When active (current slide) */
+.splide__pagination__page.is-active {
+    width: 9px !important;
+    /* size of each square */
+    height: 9px !important;
+    background-color: rgba(204, 51, 51, 1) !important;
+    /* red for active */
+    transform: scale(1.3);
+    /* slightly bigger */
+}
+
+
+.footer-1{
+    background-image: url(images/footer-img.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+       
+}
+
+/* .footer-container-2 *{
+    border: 1px solid rgb(255, 255, 255);
+} */
+
+
+/* .footer-1 *{
+    border: 1px solid rgb(255, 255, 255);
+} */
+
+.footer h1{
+    color: white;
+    font-weight: 700;
+}
+
+
+.order-now-button {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+    height: 59px;
+    width: 178px;
+    transition: all 0.3s ease;
+}
+
+.order-now-button:hover,
+.order-now-button:active {
+    background-color: rgb(219, 130, 130);
+}
+
+
+.menu-list {
+    list-style: none;
+}
+
+
+.menu-list li::before {
+    content: "> ";
+    color: rgba(204, 51, 51, 1);
+    /* font-weight: 400; */
+}
+
+
+
+

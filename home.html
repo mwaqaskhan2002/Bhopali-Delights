@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhopali Delights</title>
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="home_media.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Caveat:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+HU&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <!-- Splide CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+  <!-- ============== NavBar =========== -->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-light border-bottom navbar fixed-top ">
+      <div class="container p-3 p-lg-0">
+        <!-- Bhopali Delights Logo -->
+        <div class="navbar_logo me-auto d-flex justify-content-center align-items-center">
+          <a class="navbar-brand" href="#">
+            <figure class="">
+              <img src="images/logo.png" alt="Logo" class=" img-fluid" />
+            </figure>
+          </a>
+        </div>
+
+        <!-- Off Canvas  -->
+
+        <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasScrolling"
+          aria-labelledby="offcanvasScrolling">
+
+          <!-- Off Canvas Header -->
+
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasScrolling">
+              <img src="images/logo.png" alt="Logo" class=" img-fluid" height="100" width="100" />
+            </h5>
+            <button type="button" class="btn-close bg-light" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+
+          <!-- Off Canvas Body -->
+          <div class="offcanvas-body  d-flex flex-column flex-lg-row">
+
+            <!-- Navigation Tabs -->
+            <ul class="navbar_tabs navbar-nav justify-content-center align-items-center flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active ms-2 my-3" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link ms-2 my-3" href="#">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link ms-2 my-3" href="about_us.html">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link ms-2 my-3" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <!-- Utility Tabs -->
+            <div class="navbar_box3  d-flex justify-content-center align-items-center gap-5">
+              <div class="d-flex align-items-center flex-column flex-lg-row gap-2">
+                <!-- Cart Button -->
+                <button type="button" class="shopping_notification btn position-relative d-lg-block d-none text-center">
+                  <i class="bi bi-basket2-fill"></i>
+                  <span
+                    class="position-absolute top-0 start-100 translate-middle badge border border-light rounded-circle p-2 d-lg-block d-none">1</span>
+                </button>
+
+                
+                <div class="m-0 d-lg-block d-none ps-2">
+                  <img src="images/scooty-img.png" alt="" height="40" width="40" />
+                </div>
+                <div class="delivery-info d-lg-block d-none">
+                  <h6>Delivery Order</h6>
+                  <span>+923142376378</span>
+                </div>
+              </div>
+              <button class="login-button btn d-block me-5 text-white" type="submit" id="mainNav">Login</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shopping Button -->
+        <button type="button" class="shopping_notification btn position-relative d-block d-lg-none text-center">
+          <i class="bi bi-basket2-fill"></i>
+          <span
+            class="position-absolute top-0 start-100 translate-middle badge border border-light rounded-circle p-2 d-lg-none d-block">1</span>
+        </button>
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler ms-2" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Section 1 Hero Section -->
+
+  <section class="section-1 container-fluid d-flex align-items-center">
+    <div class="section-1_content container shadow d-flex align-items-center z-1 h-50">
+      <div class="row">
+
+        <!-- Text and Order Button -->
+        <div class="text-wrapper h-100 px-5 lh-lg col-md-9 col-12">
+          <h4>Best In Town</h4>
+          <h1 class="col-12 w-100 my-sm-2  my-2 fw-bold">enjoy fresh and tasty dishes with
+            <br><span>Bhopali taste</span>
+            that will make your day.
+          </h1>
+          <button class="order-now-button btn text-white" type="submit" id="mainNav">Order Now</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section 2 Order Section -->
+
+  <div class="section-2 container-fluid d-flex align-items-center">
+    <div class="section-2_content container my-5">
+
+      <!-- 1st Row -->
+      <div class="row p-3 g-3 ">
+
+        <!-- Chicken Biryani -->
+        <div class="col-lg-6 col-sm-12 col-12">
+          <div class="chicken-briyani card rounded-0 img-fluid">
+            <h1 class="card-title my-3 ms-2">Chicken Biryani</h1>
+            <button class="order-now-button btn text-white mt-5 ms-2" type="submit" id="mainNav">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Beef Nihari -->
+        <div class="col-lg-3 col-sm-6 col-12">
+          <div class="beef-nihari card rounded-0 ">
+            <h3 class="card-title my-3 ms-3">Beef Nihari</h3>
+            <button class="order-now-button btn text-white ms-2" type="submit" id="mainNav">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Malai Boti -->
+        <div class="col-lg-3 col-sm-6 col-12">
+          <div class="malai-boti card rounded-0 d-flex align-items-end gap-2">
+            <h3 class="card-title text-end my-3 me-2">Malai Boti</h3>
+            <button class="order-now-button btn text-white me-2" type="submit" id="mainNav">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2nd Row -->
+      <div class="row p-2 g-3 ">
+
+        <!-- Tikka Boti -->
+        <div class="col-lg-3 col-sm-6">
+          <div class="tikka-boti card rounded-0">
+            <h3 class="card-title my-3 ms-3">Tikka Boti</h3>
+            <button class="order-now-button btn text-white ms-2" type="submit" id="mainNav">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Beef Biryani -->
+        <div class="col-lg-3 col-sm-6">
+          <div class="beef-biryani card rounded-0 d-flex align-items-end gap-2">
+            <h3 class="card-title text-end my-3 me-2">Beef Biryani</h3>
+            <button class="order-now-button btn text-white me-2" type="submit" id="mainNav">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Halwa Poori -->
+        <div class="col-lg-6 col-sm-12 p-0">
+          <div class="halwa-poori card rounded-0 d-flex justify-content-around ms-2">
+            <h1 class="card-title ms-2">Halwa Poori</h1>
+            <p class="ms-2">Sale off 50% only this week</p>
+            <button class="order-now-button btn text-white ms-2" type="submit" id="mainNav">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Section 3 -->
+  <section class="section-3 container-fluid">
+    <div class="section-3-container m-5">
+      <div class="row ms-3">
+        <h4>Food Items</h4>
+        <h1 class="col-12 w-100 my-sm-2 my-lg-4 my-2 ">Popular <span>Menu</span></h1>
+      </div>
+
+      <div
+        class="my-3 section-3-2nd-row row row-cols-lg-6 row-cols-3 d-flex justify-content-center align-items-center gy-5">
+        <div class="col">
+          <div class="menuitem text-center">
+            <img src="images/chicken.png" alt="" class="img-fluid">
+            <p>Chicken</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="menuitem text-center">
+            <img src="images/beef.png" alt="" class="img-fluid">
+            <p>Beef</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="menuitem  text-center">
+            <img src="images/mutton.png" alt="" class="img-fluid mb-3">
+            <p>Mutton</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="menuitem  text-center ">
+            <img src="images/desert.png" alt="" class="img-fluid">
+            <p>Desert</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="menuitem text-center">
+            <img src="images/sweet.png" alt="" class="img-fluid">
+            <p>Sweets</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="menuitem text-center ">
+            <img src="images/veg.png" alt="" class="img-fluid ">
+            <p>Veg</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="menuitem text-center ">
+            <img src="images/chinese.png" alt="" class="img-fluid ">
+            <p>Chinese</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="menuitem text-center">
+            <img src="images/chaat.png" alt="" class="img-fluid">
+            <p>Chaat</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="menuitem text-center">
+            <img src="images/frozen-items.png" alt="" class="img-fluid">
+            <p>Frozen Items</p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="my-3 section-3rd-row row row-cols-lg-3 row-cols-md-2 row-cols-1 d-flex justify-content-center align-items-stretch g-sm-5 g-4">
+        <div class="col">
+          <div class="card d-flex flex-row border-1">
+            <img src="images/biryani.png" class="card-img-top img-fluid m-auto mx-3" alt="Chicken Biryani">
+            <div class="card-body ">
+              <h5 class="card-title">Chicken Biryani</h5>
+              <p class="card-text">Price: 1200/Kg.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card d-flex flex-row border-1">
+            <img src="images/pulao.png" class="card-img-top m-auto mx-3" alt="Pulao">
+            <div class="card-body">
+              <h5 class="card-title">Yakhni Pulao</h5>
+              <p class="card-text">Price: 1100/Kg.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card d-flex flex-row border-1">
+            <img src="images/tikka-karahi.png" class="card-img-top m-auto mx-3" alt="Tikka Karahi">
+            <div class="card-body">
+              <h5 class="card-title">Tikka Karhai</h5>
+              <p class="card-text">Price: 1200/Kg.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card d-flex flex-row border-1">
+            <img src="images/green-karahi.png" class="card-img-top m-auto mx-3" alt="Green Karahi">
+            <div class="card-body">
+              <h5 class="card-title">Green Karhai</h5>
+              <p class="card-text">Price: 1300/Kg.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card d-flex flex-row border-1">
+            <img src="images/karahi.png" class="card-img-top m-auto mx-3" alt="White Karahi">
+            <div class="card-body">
+              <h5 class="card-title">White Karhai</h5>
+              <p class="card-text">Price: 1350/Kg.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card d-flex flex-row border-1">
+            <img src="images/karahi.png" class="card-img-top m-auto mx-3" alt="Peshwari Karahi">
+            <div class="card-body">
+              <h5 class="card-title">Peshwari Karhai</h5>
+              <p class="card-text">Price: 1550/Kg.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button class="view-all-items-button btn text-white" type="submit" id="mainNav">View All Items</button>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Section 4 -->
+
+  <section class="section-4 container-fluid">
+    <div class="section-4_content container d-flex justify-content-center ">
+      <div class="row">
+
+        <!-- Text and Order Button -->
+        <div
+          class="section-4-text-wrapper text-center d-flex flex-column justify-content-center align-items-center my-5">
+          <h4 class="">Why Choose US?</h4>
+          <h1 class="fw-bolder">Best Quality
+            <span>Item Ingredients</span>
+          </h1>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5 -->
+  <section class="section-5 container-fluid d-flex flex-column align-items-center justify-content-evenly">
+    <div class="section-5-container-1 container mt-5 d-flex justify-content-center ">
+      <div class="row d-flex justify-content-center text-center mb-5">
+        <h1>Our aim is to offer Bhopali Taste</h1>
+        <button class="order-now-button btn text-white my-4" type="submit" id="mainNav">Order Now</button>
+      </div>
+    </div>
+
+    <!-- Container 2 -->
+    <div class="section-5-container-2 container d-lg-flex justify-content-lg-between align-items-stretch">
+      <div class="row col-lg-6 col-12 mb-5 d-lg-flex flex-column">
+        <h4>Delivery</h4>
+        <h1 class="">A Moments of Delivered <span>On Right Time & Place</span></h1>
+        <p>Consistently, in this era of so many foody people visits our website ‘Bhopali delights’ newly around the
+          globe. We’re tied in with presenting crisp, desi or Mughal foods, regardless of whether it implies going</p>
+
+        <!-- Delivery Info -->
+        <div class="delivery-info d-flex col-md-9 col-lg-12 align-items-end justify-content-evenly">
+          <img src="images/scooty-img.png" alt="" height="77" width="82" class="img-fluid" />
+          <div class="d-flex flex-column align-items-stretch mx-3 mx-lg-0">
+            <h6>Delivery Order</h6>
+            <span class="fw-bolder">+923142376378</span>
+          </div>
+          <button class="section-5-order-now-button btn px-4 py-3" type="submit" id="mainNav">Order Now</button>
+        </div>
+      </div>
+
+      <div class="row d-flex col-lg-6 col-12 justify-content-center text-center mb-5">
+        <img src="images/delivery-vector.png" alt="delivery-vector" class="img-fluid delivery-vector">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6 -->
+  <section class="section-6 container-fluid d-flex align-items-center justify-content-center">
+    <div class="container m-5">
+      <div class="row align-items-end">
+        <!-- Text -->
+        <div class="section-6-text-wrapper col-lg-5 col-12">
+          <h4>Food Items</h4>
+          <h1 class="">Popular <span>Dishes</span></h1>
+        </div>
+
+        <!-- Pill Tabs -->
+        <div class="col-lg-7 col-12 my-3 mb-lg-4">
+          <ul class="pill_tabs nav nav-pills justify-content-lg-end justify-content-center align-items-end">
+            <li class="nav-item mx-2">
+              <a class="nav-link active px-3 py-lg-3 rounded-2" data-bs-toggle="pill" href="#tab1">All Items</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link px-3 py-lg-3 rounded-2" data-bs-toggle="pill" href="#tab2">Chicken</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link px-3 py-lg-3 rounded-2" data-bs-toggle="pill" href="#tab3">Beef</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link px-3 py-lg-3 rounded-2" data-bs-toggle="pill" href="#tab4">Mutton</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link px-3 py-lg-3 rounded-2" data-bs-toggle="pill" href="#tab5">Chinese</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="pills_content row">
+          <div class="tab-content mt-4">
+            <div
+              class="tab-pane show active row row-cols-lg-3 row-cols-md-2 row-cols-1 d-flex justify-content-center align-items-stretch g-sm-5 g-4"
+              id="tab1">
+
+              <div class="col position-relative">
+                <div class="card d-flex flex-row align-items-center p-3">
+                  <img src="images/hyderabadi-qeema.png" class="img-fluid rounded-circle me-3"
+                    style="width: 80px; height: 80px;" alt="Hyderabadi Qeema">
+                  <div class="card-body p-0">
+                    <h5 class="card-title fw-semibold mb-1">Hyderabadi Qeema</h5>
+                    <p class="card-text mb-0">Price: 1500/Kg</p>
+                  </div>
+                </div>
+                <span
+                  class="badge bg-dark text-white position-absolute top-0 start-0 translate-middle-y ms-3 px-3 py-2">HOT</span>
+              </div>
+
+              <div class="col position-relative">
+                <div class="card d-flex flex-row align-items-center p-3">
+                  <img src="images/palak-gosht.png" class="img-fluid rounded-circle me-3"
+                    style="width: 80px; height: 80px;" alt="Palak Gosht">
+                  <div class="card-body p-0">
+                    <h5 class="card-title fw-semibold mb-2">Palak Gosht</h5>
+                    <p class="card-text mb-0">Price: 1300/Kg</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col position-relative">
+                <div class="card d-flex flex-row align-items-center p-3">
+                  <img src="images/shahi-qorma.png" class="img-fluid rounded-circle me-3"
+                    style="width: 80px; height: 80px;" alt="Shahi Qorma">
+                  <div class="card-body p-0">
+                    <h5 class="card-title fw-semibold mb-1">Shahi Qorma</h5>
+                    <p class="card-text mb-0">Price: 1500/Kg</p>
+                  </div>
+                </div>
+                <span
+                  class="badge bg-danger text-white position-absolute top-0 start-0 translate-middle-y ms-3 px-3 py-2">NEW</span>
+              </div>
+
+              <div class="col position-relative">
+                <div class="card d-flex flex-row align-items-center p-3">
+                  <img src="images/karahi-pakora.png" class="img-fluid rounded-circle me-3"
+                    style="width: 80px; height: 80px;" alt="Karahi Pakora">
+                  <div class="card-body p-0">
+                    <h5 class="card-title fw-semibold mb-1">Karahi Pakora</h5>
+                    <p class="card-text mb-0">Price: 1500/Kg</p>
+                  </div>
+                </div>
+                <span
+                  class="badge bg-dark text-white position-absolute top-0 start-0 translate-middle-y ms-3 px-3 py-2">SALE</span>
+              </div>
+
+              <div class="col position-relative">
+                <div class="card d-flex flex-row align-items-center p-3">
+                  <img src="images/balochi-tikka-karahi.png" class="img-fluid rounded-circle me-3"
+                    style="width: 80px; height: 80px;" alt="Baloochi Tikka Karahi">
+                  <div class="card-body p-0">
+                    <h5 class="card-title fw-semibold mb-1">Baloochi Tikka Karahi</h5>
+                    <p class="card-text mb-0">Price: 1600/Kg</p>
+                  </div>
+                </div>
+                <span
+                  class="badge bg-dark text-white position-absolute top-0 start-0 translate-middle-y ms-3 px-3 py-2">HOT</span>
+              </div>
+
+              <div class="col position-relative">
+                <div class="card d-flex flex-row align-items-center p-3">
+                  <img src="images/bihari-boti.png" class="img-fluid rounded-circle me-3"
+                    style="width: 80px; height: 80px;" alt="Bihari Boti">
+                  <div class="card-body p-0">
+                    <h5 class="card-title fw-semibold mb-2">Bihari Boti (8 sticks)</h5>
+                    <p class="card-text mb-0">Price: 900/Kg</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+  </section>
+
+
+  <!-- Section 7 -->
+  <section class="section-7 container-fluid d-flex justify-content-center align-items-center ">
+    <div class="container justify-content-center my-5">
+
+      <!-- Chef -->
+      <div class="row d-flex flex-column flex-lg-row">
+        <div class="chef col-lg-6 col-12 position-relative mb-4 mb-lg-0 d-flex justify-content-center justify-content-lg-start">
+          <!-- Vector Image -->
+          <img src="images/section-7-vector image.png" alt="" class="img-fluid position-absolute z-0 d-none d-md-block ">
+
+          <!-- Chef Wrapper -->
+          <div class="chef-image-wrapper col-8 position-relative">
+
+            <!-- Chef Image -->
+            <img src="images/rafat-noman.png" alt="rafat-noman" class="chef-image img-fluid">
+
+            <!-- Food Item -->
+            <div class="food-item position-absolute z-2 bottom-0 end-0 text-center text-white p-3 bg-danger px-5 py-3 d-flex flex-column justify-content-center align-items-center img-fluid">
+              <img src="images/food-item-vector1.png" alt=""
+                class="img-fluid vector-1 position-absolute z-2 top-0 start-0 fw-light" height="65" width="73">
+
+              <img src="images/section-7-vector-image-2.png" alt="" class="img-fluid mb-1" height="60" width="60">
+              <p class="mb-0 fs-3 fw-bold">1320</p>
+              <p class="mb-0 small">Food Item</p>
+
+              <img src="images/food-item-vector2.png" alt=""
+                class="img-fluid vector-2 position-absolute z-2 bottom-0 end-0" height="50" width="65">
+            </div>
+
+            <!-- Chef Name -->
+            <div class="chef-name">
+              <h4 class="mt-3 mb-0 fw-bold ">Rafat Nauman</h4>
+              <p class="text-muted">Chief Officer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text Wrapper -->
+        <div class="section-7-text-wrapper col-lg-6 col-12 d-flex flex-column justify-content-center text-center text-lg-start">
+          <h4 class="mb-1">Our Chef</h4>
+          <h1 class="fw-bold">We Serve <span>Passion</span></h1>
+          <p class="mt-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dolore magna
+            aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat.
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            Excepteur
+            sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section 8 -->
+  <section class="section-8 container-fluid d-flex justify-content-center align-items-center">
+    <div class="container ">
+      <div class="row flex-column">
+
+        <div class="section-8-text-wrapper col-12 text-center">
+          <h4>Testimonial</h4>
+          <h1 class="fw-bold">Client <span>Feedback</span></h1>
+        </div>
+
+        <div class="splide" aria-label="Client Testimonials">
+          <div class="splide__track px-5 py-5">
+            <div class="splide__list container  ">
+
+              <li class="splide__slide d-flex justify-content-center ">
+                <div class="col-lg-12 col-11 testimonial-card-1 card ps-3 position-relative ">
+                  <div class="testimonial-card mb-3 d-flex flex-column">
+                    <div class="d-flex flex-row">
+                      <img src="images/card-1-profile.png" alt="" class="testimonial-img">
+                      <div class="card-body d-flex flex-column">
+                        <p class="card-title">Jameel</p>
+                        <p class="card-text">CEO A4Tech Ltd.</p>
+                      </div>
+                    </div>
+
+                    <div>
+                      <p class="card-text m-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore
+                        magna
+                        aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                        commodo
+                        consequat.</p>
+                    </div>
+                    <img src="images/french-fries-vector.png" alt="" class="position-absolute end-0" height="100">
+                  </div>
+                </div>
+              </li>
+              <li class="splide__slide d-flex justify-content-center">
+                <div class="col-lg-12 col-11 testimonial-card-1 card ps-3 position-relative">
+                  <div class="testimonial-card mb-3 d-flex flex-column">
+                    <div class="d-flex flex-row">
+                      <img src="images/card-2-img.png" alt="" class="testimonial-img">
+                      <div class="card-body d-flex flex-column">
+                        <p class="card-title">Lubna Khan</p>
+                        <p class="card-text">CEO A4Tech Ltd.</p>
+                      </div>
+                    </div>
+
+                    <div>
+                      <p class="card-text m-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore
+                        magna
+                        aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                        commodo
+                        consequat.</p>
+                    </div>
+                    <img src="images/french-fries-vector.png" alt="" class="position-absolute end-0" height="100">
+                  </div>
+                </div>
+              </li>
+              <li class="splide__slide d-flex justify-content-center">
+                <div class="col-lg-12 col-11 testimonial-card-1 card ps-3 position-relative">
+                  <div class="testimonial-card mb-3 d-flex flex-column">
+                    <div class="d-flex flex-row">
+                      <img src="images/card-1-profile.png" alt="" class="testimonial-img">
+                      <div class="card-body d-flex flex-column">
+                        <p class="card-title">Jameel</p>
+                        <p class="card-text">CEO A4Tech Ltd.</p>
+                      </div>
+                    </div>
+
+                    <div>
+                      <p class="card-text m-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore
+                        magna
+                        aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                        commodo
+                        consequat.</p>
+                    </div>
+                    <img src="images/french-fries-vector.png" alt="" class="position-absolute end-0" height="100">
+                  </div>
+                </div>
+              </li>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer container-fluid d-flex flex-column align-items-center justify-content-center">
+    <div class="footer-container container m-5 d-flex flex-column ">
+      <div class="row py-5">
+
+        <div class="col-lg-6 footer-text-wrapper text-center text-lg-start">
+          <h1 class="fw-bold">Our Weekly <span>Newsletter</span></h1>
+        </div>
+
+
+        <div class="col-lg-6 footer-subsciber d-flex align-items-center justify-content-center">
+          <div class="input-group subscribe-input-group justify-content-lg-end justify-content-center">
+
+            <span class="" id="email-icon">
+              <input type="text" class="form-control subscribe-input" placeholder="Enter Email Address"
+                aria-label="Email address" aria-describedby="subscribe-button">
+            </span>
+            <button class="btn btn-danger subscribe-btn" type="submit" id="subscribe-button">
+              Subscribe
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <div class="footer-container2 container">
+      <div class="row row-cols-lg-4 row-cols-md-2 row-cols-1 g-4">
+        <div class="col ">
+          <p>Bhopali Delights</p>
+          <p class="text-secondary fs-6">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt labore et dolore magna aliqua.</p>
+        </div>
+        <div class="col">
+          <p>Product Categories</p>
+          <ul class="menu-list">
+            <li><a href="">Chicken</a></li>
+            <li><a href="">Beef</a></li>
+            <li><a href="">Mutton</a></li>
+            <li><a href="">Desert</a></li>
+            <li><a href="">Sweets</a></li>
+            <li><a href="">Veg</a></li>
+            <li><a href="">Chinese</a></li>
+            <li><a href="">Chat</a></li>
+            <li><a href="">Frozen Items</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <p class="text-primary-emphasis">Bhopali Delights</p>
+          <div class="d-flex flex-column contact-list">
+          
+            <div class="contact-number d-flex align-items-center mb-3">
+              <a href=""><i class=" bi bi-telephone me-2"></i>+923142376378</a>
+            </div>
+          
+            <div class="contact-mail d-flex align-items-center">
+              <a href=""><i class="bi bi-envelope  me-2"></i>info@bhopalidelights.com</a>
+            </div>
+          
+          </div>
+        </div>
+        <div class="col d-flex flex-column justify-content-end">
+          <p>Follow Us</p>
+          <div class="social-media d-flex gap-3">
+            <a href=""><i class="fa-brands fa-facebook-f" style="color: #cc3333;"></i></a>
+            <a href=""><i class="fa-brands fa-twitter" style="color: #cc3333;"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin-in" style="color: #cc3333;"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="quick-links row mt-5">
+        <div class="container d-flex flex-column justify-content-center align-items-center">
+          <img src="images/logo.png" alt="Bhopali Delights Logo" height="98" width="101">
+
+          <nav class="links">
+            <ul class="d-flex gap-3 list-unstyled">
+              <li><a href="">Home</a></li>
+              <li><a href="">Menu</a></li>
+              <li><a href="">About Us</a></li>
+              <li><a href="">Contact Us</a></li>
+            </ul>
+          </nav>
+
+        </div>
+      </div>
+
+      <div class="footer-copyright-bar d-flex flex-row justify-content-between">
+        <p>Copyright &copy; 2022 <span style="color: #cc3333;">Bhopalidelights</span></p>
+        <p>Powered By: <img src="images/digitech-logo.png" alt="digitech infra associates"></p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <!-- Splide JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+
+</html>

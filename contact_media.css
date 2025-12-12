@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (min-width: 992px) {
+    .contact-form{
+        margin-left: -150px;
+        /* height: 85%; */
+    }
+}
+
+
+@media (max-width: 992px) {
+
+    .offcanvas-body{
+        background-color: rgb(56, 55, 55);
+    }
+    
+    /* .contact-form{
+        height: 90%;
+    } */
+}
+
+
+@media (max-width: 768px){
+
+}
+
+
+
+
+@media (max-width: 576px){
+
+}

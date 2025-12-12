@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (min-width: 992px){
+
+    .section-3-card-wrapper{
+        margin-left: -50%;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .offcanvas-body{
+        background-color: rgb(56, 55, 55);
+    }
+    
+}
+
+ 
+
+
+
+@media (max-width: 768px){
+
+}
+
+
+
+
+@media (max-width: 576px){
+    .card-1, .card-2, .card-3 {
+        width: 55%;
+    }
+}

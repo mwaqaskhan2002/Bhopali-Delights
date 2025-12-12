@@ -1,0 +1,793 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins";
+}
+
+/* header{
+    border: 1px solid black;
+} */
+
+/* .navbar-container * {
+    border: 1px solid black;
+} */
+/* 
+.navbar_logo *{
+    border: 1px solid black;
+} */
+
+.navbar_logo a {
+    height: 40px;
+}
+
+.navbar_logo img {
+    height: 120px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Navbar Tabs */
+
+.navbar_tabs {
+    /* border: 1px solid rgb(20, 20, 20); */
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-link {
+    color: rgba(42, 67, 93, 1);
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: rgba(204, 51, 51, 1);
+}
+
+/* 
+<!-- Navbar button logo and login --> */
+
+/* .navbar_box3{
+    border: 1px solid black;
+} */
+
+.shopping_notification {
+    background-color: rgba(204, 51, 51, 1);
+    border-radius: 50%;
+    color: white;
+    height: 50px;
+    width: 50px;
+    font-size: 20px;
+}
+
+.shopping_notification:hover {
+    background-color: rgb(214, 25, 25);
+}
+
+.shopping_notification i {
+    font-weight: 900;
+    height: 20px;
+}
+
+.shopping_notification span {
+    background-color: rgba(255, 153, 51, 1);
+    font-size: 12px;
+    width: 30px;
+    height: 30px;
+}
+
+.delivery-info {
+    font-size: 14px;
+    color: rgba(42, 67, 93, 1);
+    line-height: 1.2;
+}
+
+.delivery-info span {
+    font-size: 20px;
+    color: rgba(204, 51, 51, 1);
+    font-weight: 700;
+}
+
+.login-button {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.login-button:hover,
+.login-button:active {
+    background-color: rgb(219, 130, 130);
+}
+
+.navbar-toggler {
+    border: none;
+    font-size: 1.2rem;
+}
+
+.navbar-toggler:focus,
+.btn-close:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.offcanvas-header {
+    background-color: rgba(204, 51, 51, 1);
+}
+
+/* Section 1 */
+
+.section-1 {
+    height: 990px;
+    background-image: url(images/section-1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.section-1_content {
+    /* border: 1px solid black; */
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 29px;
+    width: 65% !important;
+}
+
+/* Text Wrapper */
+
+.text-wrapper {
+    /* border: 1px solid black; */
+    color: rgba(42, 67, 93, 1);
+    font-size: 60px;
+    font-weight: 800;
+    font-family: "Poppins";
+    /* line-height: 50%; */
+    text-transform: uppercase;
+}
+
+.text-wrapper h4 {
+    font-family: "Caveat";
+
+    color: rgba(204, 51, 51, 1);
+    font-size: 36px;
+    text-transform: capitalize;
+}
+
+.text-wrapper h1 span {
+    /* border: 1px solid black; */
+    color: rgba(204, 51, 51, 1);
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+/* Order Now Button */
+
+.order-now-button {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+    height: 59px;
+    width: 178px;
+    transition: all 0.3s ease;
+}
+
+.order-now-button:hover,
+.order-now-button:active {
+    background-color: rgb(219, 130, 130);
+}
+
+/* Section 2 */
+
+/* .section-2{
+    border: 1px solid black;
+} */
+
+/* .section-2_content *{
+    border: 1px solid black;
+} */
+
+.section-2_content .card {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 270px;
+    color: white;
+}
+
+.section-2_content .card h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.section-2_content .card h3 {
+    font-size: 24px;
+    font-weight: 700;
+    width: min-content;
+}
+
+.section-2_content .card p {
+    font-size: 16px;
+}
+
+.section-2_content button {
+    height: 39px;
+    width: 107px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.section-2_content button:hover,
+.section-2_content button:active {
+    background-color: rgb(219, 130, 130);
+}
+
+.chicken-briyani {
+    /* border: 1px solid black; */
+    background-image: url(images/chicken-biryani.png);
+}
+
+.beef-nihari {
+    /* border: 1px solid black; */
+    background-image: url(images/beef-nihari.png);
+}
+
+.malai-boti {
+    /* border: 1px solid black; */
+    background-image: url(images/malai-boti.png);
+}
+
+.tikka-boti {
+    background-image: url(images/tikka-boti.png);
+}
+
+.beef-biryani {
+    background-image: url(images/beef-biryani.png);
+}
+
+.halwa-poori {
+    background-image: url(images/halwa-puri.png);
+}
+
+.halwa-poori button {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+}
+
+/* Section 3 */
+.section-3 {
+    /* border: 1px solid black; */
+    background-image: url("images/section-3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* .section-3{
+    border: 1px solid black;
+    
+} */
+
+.section-3-container {
+    /* border: 1px solid black; */
+    color: rgba(42, 67, 93, 1);
+}
+
+.section-3-container h1 {
+    font-size: 48px;
+    font-weight: 700;
+    font-family: "Poppins";
+    line-height: 50%;
+    text-transform: uppercase;
+}
+
+.section-3-container span {
+    color: rgba(204, 51, 51, 1);
+    text-transform: uppercase;
+}
+
+.section-3-container h4 {
+    font-family: "Caveat";
+    color: rgba(204, 51, 51, 1);
+    font-size: 36px;
+    text-transform: capitalize;
+}
+
+.menuitem {
+    height: 150px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    border: 1px solid rgba(230, 230, 230, 1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Corrected Hover Selector */
+.menuitem:hover {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+}
+
+.menuitem p {
+    margin-bottom: 0;
+}
+
+.menuitem img {
+    max-height: 80px;
+    width: auto;
+    object-fit: contain;
+    mix-blend-mode: normal;
+}
+
+/* .section-3rd-row * {
+    border: 1px solid black;
+} */
+
+.section-3rd-row .card {
+    height: 120px;
+    min-width: 15rem;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.section-3rd-row .card:hover {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+}
+
+.card img {
+    max-height: 100px;
+    width: 20%;
+}
+
+.card-body {
+    width: 40px;
+}
+
+.section-3-3rd-row .card-title {
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 0.25rem;
+    max-width: min-content;
+}
+
+.section-3-3rd-row p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.view-all-items-button {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+    height: 59px;
+    width: 178px;
+    border-radius: 7px;
+    transition: all 0.3s ease;
+}
+
+.view-all-items-button:hover,
+.view-all-items-button:active {
+    background-color: rgb(219, 130, 130);
+}
+
+/* Section 4 */
+.section-4 {
+    background-image: url(images/section-4.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 620px;
+}
+
+.section-4_content {
+    /* border: 1px solid black; */
+    text-transform: uppercase;
+}
+
+.section-4-text-wrapper {
+    max-width: 400px;
+    color: rgba(42, 67, 93, 1);
+    font-size: 48px;
+    font-weight: 800;
+    font-family: "Poppins";
+}
+
+.section-4_content h4 {
+    font-family: "Caveat";
+    color: rgba(204, 51, 51, 1);
+    font-size: 36px;
+    text-transform: capitalize;
+}
+
+.section-4_content h1 span {
+    /* border: 1px solid black; */
+    color: rgba(204, 51, 51, 1);
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+/* .section-4_content *{
+    border: 1px solid black;
+} */
+
+/* Section 5 */
+
+/* .section-5-container-2 *{
+    border: 1px solid black;
+    color: rgba(42, 67, 93, 1);
+} */
+.section-5 {
+    /* border: 1px solid black; */
+    background-image: url(images/section-5.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.section-5 h1 {
+    color: rgba(42, 67, 93, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+.section-5-container-1 h1 {
+    font-size: 50px;
+}
+
+.section-5-container-2 h1 {
+    font-size: 48px;
+    max-width: max-content;
+}
+
+.section-5-container-2 h4 {
+    font-family: "Caveat";
+    font-size: 36px;
+
+    color: rgba(204, 51, 51, 1);
+}
+
+.section-5-container-2 span {
+    color: rgba(204, 51, 51, 1);
+}
+
+.section-5-container-2 p {
+    font-size: 16px;
+}
+
+.section-5-container-2 .delivery-info span {
+    font-size: 24px;
+}
+
+.section-5-order-now-button {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.section-5-order-now-button:hover,
+.section-5-order-now-button:active {
+    background-color: rgb(219, 130, 130);
+}
+
+.delivery-vector {
+    width: 100%;
+    height: auto;
+}
+
+/* Section 6 */
+
+.section-6 {
+    background-color: rgba(255, 248, 238, 1);
+}
+
+/* .section-6 *{
+    border: 1px solid black;
+} */
+
+/* Text Wrapper */
+.section-6-text-wrapper h4 {
+    font-family: "Caveat";
+    font-size: 36px;
+    color: rgba(204, 51, 51, 1);
+}
+
+.section-6-text-wrapper h1 {
+    color: rgba(42, 67, 93, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+.section-6-text-wrapper span {
+    color: rgba(204, 51, 51, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+/* Pill Tabs */
+.pill_tabs {
+    /* border: 1px solid black; */
+    color: rgba(42, 67, 93, 1);
+    font-size: 15px;
+}
+
+.pill_tabs .nav-link:hover {
+    color: white;
+    background-color: rgba(204, 51, 51, 1);
+}
+
+.pill_tabs .nav-link.active {
+    color: white;
+    background-color: rgba(204, 51, 51, 1);
+}
+
+/* .pills_content {
+  border: 1px solid black;
+} */
+
+.tab-pane .card {
+    height: 120px;
+    min-width: 15rem;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+    background: transparent;
+}
+
+.tab-pane .card:hover {
+    background-color: rgba(204, 51, 51, 1);
+    color: white;
+}
+
+.tab-pane .card:hover .card-text {
+    color: white !important;
+}
+
+.card img {
+    max-height: 100px;
+    width: 20%;
+}
+
+
+.tab-pane .card-title {
+    font-weight: 600;
+    font-size: 18px;
+    max-width: min-content;
+    color: rgba(42, 67, 93, 1);
+}
+
+.tab-pane .card-text {
+    font-size: 16px;
+    margin-bottom: 0;
+    color: rgba(204, 51, 51, 1);
+}
+
+
+/* Section 7 */
+
+/* .section-7 .container{
+    border: 1px solid black;
+} */
+
+/* .chef{
+    border: 1px solid black;
+} */
+
+.section-7 .food-item {
+    /* border: 1px solid black; */
+    border-radius: 5px;
+    transform: translate(40%, -10%);
+}
+
+.section-7-text-wrapper h4 {
+    font-family: "Caveat";
+    font-size: 36px;
+    color: rgba(204, 51, 51, 1);
+}
+
+.section-7-text-wrapper h1 {
+    color: rgba(42, 67, 93, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+.section-7-text-wrapper span {
+    color: rgba(204, 51, 51, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+.section-7-text-wrapper p {
+    font-size: 16px;
+    color: rgba(114, 114, 114, 1);
+    /* width: 80% !important; */
+}
+
+
+/* Section 8 */
+.section-8 {
+    height: 684px;
+    background-color: rgba(255, 248, 238, 1);
+    background-image: url(images/section-8.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.section-8 {
+    color: rgba(42, 67, 93, 1);
+}
+
+/* .section-8-text-wrapper{
+    border: 1px solid black;
+} */
+
+.section-8-text-wrapper h4 {
+    font-family: "Caveat";
+    font-size: 36px;
+    color: rgba(204, 51, 51, 1);
+}
+
+.section-8-text-wrapper h1 {
+    color: rgba(42, 67, 93, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+.section-8-text-wrapper span {
+    color: rgba(204, 51, 51, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+
+.testimonial-card-1 {
+    background-color: white;
+    /* height: 250px; */
+}
+
+.testimonial-card {
+    background-color: white;
+}
+
+.card-title {
+    font-size: 18px;
+}
+
+.card-test {
+    font-size: 15px;
+}
+
+.testimonial-img {
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+
+.splide__pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    /* space between squares */
+    margin-top: 1rem;
+    /* space between dots */
+}
+
+/* Each dot */
+.splide__pagination__page {
+    width: 4px !important;
+    /* size of each square */
+    height: 4px !important;
+    border-radius: 0 !important;
+    background-color: rgba(42, 67, 93, 1) !important;
+    /* default grey color */
+    border: none;
+    transition: all 0.3s ease;
+}
+
+/* When active (current slide) */
+.splide__pagination__page.is-active {
+    width: 9px !important;
+    /* size of each square */
+    height: 9px !important;
+    background-color: rgba(204, 51, 51, 1) !important;
+    /* red for active */
+    transform: scale(1.3);
+    /* slightly bigger */
+}
+
+/* Footer */
+
+footer {
+    /* height: 808px; */
+    background-image: url(images/footer.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* footer *{
+    border: 1px solid black;
+} */
+
+.footer-container {
+    border-bottom: 2px solid rgba(204, 51, 51, 1);
+}
+
+.footer-text-wrapper h1 {
+    color: rgba(42, 67, 93, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+.footer-text-wrapper span {
+    color: rgba(204, 51, 51, 1);
+    font-family: "Poppins";
+    font-weight: 700;
+}
+
+
+/* .footer-container2 .row * {
+    border: 1px solid black;
+} */
+
+.footer-container2 {
+    font-size: 18px;
+    color: #2A435D;
+}
+
+.contact-number i, .contact-mail i{
+    color: rgba(204, 51, 51, 1);
+    font-size: 21px;
+}
+
+.contact-mail a, .contact-number a{
+    text-decoration: none;
+    color: #2A435D;
+    font-size: 18px;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-list li::before {
+    content: "> ";
+    color: rgba(204, 51, 51, 1);
+    /* font-weight: 400; */
+}
+
+.menu-list a {
+    text-decoration: none;
+    color: #2A435D;
+    font-size: 15px;
+}
+
+/* .quick-links *{
+    border: 1px solid rgb(255, 93, 93);
+} */
+
+.links li {
+    list-style: none;
+}
+.links a {
+    text-decoration: none;
+    color: #2A435D;
+    font-size: 15px;
+}
+.links a:hover {
+    color: rgb(255, 93, 93);
+}
+
+.footer-copyright-bar{
+    font-family: 'Robot, san-serif';
+    font-size: 16px;
+}
